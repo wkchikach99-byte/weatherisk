@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "weatherisk: A Python Package for Spatial Clustering of Climate Extremes via Max-Stable Processes"
-version: 0.2.0
-date-released: 2026-11-17
+version: 0.2.1
+date-released: 2026-12-03
 license: MIT
 
 authors:
@@ -43,8 +43,8 @@ repository-code: "https://github.com/wkchikach99-byte/weatherisk"
 
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24326579"
-    description: "Zenodo archived release v0.2.0"
+    value: "10.5281/zenodo.20069738"
+    description: "Zenodo concept DOI; resolves to the latest archived release"
 
 references:
   - type: article

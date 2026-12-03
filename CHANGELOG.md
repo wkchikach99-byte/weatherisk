@@ -6,6 +6,18 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
 
+## [0.2.1] — 2026-12-03
+
+### Added
+- `LICENSE.txt`, a copy of `LICENSE`. SoftwareX requires this file name in the repository snapshot that a paper links to.
+
+### Changed
+- `README.md`, `CITATION.cff` and `pyproject.toml` give the Zenodo concept DOI, which resolves to the latest archived release.
+
+The package code and its results are unchanged from 0.2.0.
+
+---
+
 ## [0.2.0] — 2026-11-17
 
 ### Removed
